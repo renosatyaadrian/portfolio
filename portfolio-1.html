@@ -90,14 +90,14 @@
         </div>
           
           <div class="blog-tags inline-tags" id="project-tech-tags">
-              <span class="blog-tag-item">.NET 8</span>
-              <span class="blog-tag-item">Kafka</span>
-              <span class="blog-tag-item">Microservices</span>
+            <span class="blog-tag-item">.NET 10</span>
+            <span class="blog-tag-item">Kafka</span>
+            <span class="blog-tag-item">Microservices</span>
             <span class="blog-tag-item">SQL Server</span>
-              <span class="blog-tag-item">Redis</span>
-              <span class="blog-tag-item">GraphQL</span>
-              <span class="blog-tag-item">Azure OpenAI</span>
-            </div>
+            <span class="blog-tag-item">Redis</span>
+            <span class="blog-tag-item">GraphQL</span>
+            <span class="blog-tag-item">Azure OpenAI</span>
+          </div>
 
           <h1 class="h1 article-title detail-title">ERP Astra Honda Motor (100K+ Users)</h1>
           
@@ -105,82 +105,79 @@
 
         <figure class="detail-banner-box">
           
-          <img src="./assets/images/Project 1.png" alt="Event Driven Microservices Architecture" loading="lazy">
+          <img src="./assets/images/Project 1.png" alt="ERP Astra Honda Motor architecture overview" loading="lazy">
         </figure>
 
         <div class="detail-content">
 
-          <p style="text-align: justify;">
-            This project involves the implementation of a complex <strong>Event-Driven Microservices ERP system</strong>, engineered to support the operations of <strong>100,000+ users</strong> and <strong>500+ dealers</strong> across Sales, Service, and Finance modules for Astra Honda Motor (AHM).
+          <p>
+            Built a mission-critical <strong>event-driven ERP platform</strong> for Astra Honda Motor to support
+            <strong>100,000+ users</strong> and <strong>500+ dealers</strong> across Sales, Service, and Finance.
           </p>
-          <p style="text-align: justify;">
-            As the <strong>.NET Backend Developer</strong>, my contributions included developing the financial backbone, maintaining MS SQL Server integrity, optimizing queries using GraphQL/Redis, and integrating an innovative AI-powered CV recommendation engine (Azure OpenAI).
+          <p>
+            As a <strong>.NET Backend Engineer</strong> on this project, I focused on financial service flows,
+            data integrity in SQL Server, query acceleration with GraphQL/Redis, and resilient asynchronous
+            processing on Kafka. The project environment uses <strong>.NET 10</strong> for the current implementation;
+            I was not responsible for the framework migration itself.
           </p>
 
-          <h2 class="h3 content-heading">Core Challenges & Goals</h2>
+          <h2 class="h3 content-heading">Recruiter Snapshot</h2>
 
           <ul class="detail-list">
-            <li>
-              <strong>• Ingest Massive Volumes:</strong>
-                <li>Ensuring the system can handle massive transaction volumes from 500+ dealers without degrading the performance of the Command Side (MS SQL Server).
-            </li>
-            <li>
-              <strong>• Near Real-Time Projections:</strong>
-                <li>Maintaining up-to-date and low-latency read-optimized data served through GraphQL and RESTful APIs, supported by Kafka-based messaging.
-            </li>
-            <li>
-              <strong>• System Reliability:</strong>
-                <li>Ensuring the complex distributed Microservices system is reliably verifiable through rigorous E2E Scenarios and high code coverage standards.
-            </li>
+            <li><strong>Scale:</strong> 100K+ internal users and 500+ dealer branches.</li>
+            <li><strong>Domain:</strong> Financial and operational ERP workflows.</li>
+            <li><strong>Focus:</strong> Reliability, performance, and data consistency.</li>
           </ul>
 
           <h2 class="h3 content-heading">Architecture Overview</h2>
-          
 
           <ul class="detail-list">
             <li>
-              <strong>Ingestion & Command:</strong> 
+              <strong>Ingestion and command side</strong>
               <ul>
-                  <li>- .NET 8 Microservices act as Producers, publishing transactional Events to Kafka.</li>
-                  <li>- Canonical writes (Commands) are executed against the MS SQL Server, guaranteeing ACID properties.</li>
+                <li>.NET 10 services publish transactional events to Kafka.</li>
+                <li>Canonical writes run in SQL Server with strict ACID guarantees.</li>
               </ul>
             </li>
             <li>
-              <strong>Processing & Query:</strong> 
+              <strong>Processing and query side</strong>
               <ul>
-                  <li>- Independent Consumer Groups (Microservices) consume these Events, execute asynchronous business logic.</li>
-                  <li>- Updates the Query Side databases (optimized for reads).</li>
+                <li>Independent consumer groups process events asynchronously.</li>
+                <li>Read-optimized projections are exposed through GraphQL and REST APIs.</li>
               </ul>
             </li>
             <li>
-              <strong>Event Store:</strong> 
+              <strong>Event store and replay</strong>
               <ul>
-              Apache Kafka serves as the persistent append-only log, acting as the historical source of truth for audit and event replay.
+                <li>Kafka acts as append-only history for auditability and replay recovery.</li>
+              </ul>
             </li>
           </ul>
 
-          <h2 class="h3 content-heading">Critical Performance Tuning</h2>
+          <h2 class="h3 content-heading">Key Contributions</h2>
 
-          <ul class="detail-list" style="list-style-type: disc !important; padding-left: 20px !important;">
+          <ul class="detail-list">
             <li>
-              <strong>Kafka Stream Tuning:</strong> 
-              <ul style="list-style-type: circle !important; padding-left: 20px !important;">
-                <li>- Carefully sizing partitions to match consumer parallelism.</li>
-                <li>- Utilizing batched commits and idempotent consumers.</li>
-                <li>- Optimizing serialization formats (e.g., Avro / Protobuf).</li>
+              <strong>Kafka throughput optimization</strong>
+              <ul>
+                <li>Scaled partitioning to match consumer parallelism.</li>
+                <li>Implemented idempotent patterns and safe batch commits.</li>
+                <li>Improved serialization strategy for lower latency.</li>
               </ul>
             </li>
             <li>
-              <strong>Database Tuning (MS SQL Server):</strong>
-              <p style="text-align: justify; margin-top: 5px; margin-bottom: 15px;">
-                Performing meticulous Query Plan Analysis and implementing efficient indexing on MS SQL Server for Command Side optimization.
-              </p>
+              <strong>Database performance tuning</strong>
+              <ul>
+                <li>Analyzed query plans and introduced targeted indexing.</li>
+                <li>Reduced write contention in high-volume finance workflows.</li>
+              </ul>
             </li>
             <li>
-              <strong>Query Side Acceleration:</strong>
-              <p style="text-align: justify; margin-top: 5px; margin-bottom: 5px;">
-                Implementing Redis Caching and leveraging GraphQL as the Projection Layer to significantly reduce read load on the primary database and lower latency for user-facing APIs.
-              </p>
+              <strong>Read-side acceleration</strong>
+              <ul>
+                <li>Integrated Redis caching to reduce hot-path database pressure.</li>
+                <li>Delivered faster API responses for user-facing use cases.</li>
+              </ul>
             </li>
           </ul>
 

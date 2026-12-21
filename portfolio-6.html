@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vehicle Counting and Classification at Crossroads Using YOLOv3</title>
+  <title>Vehicle Counting and Classification at Crossroads Using YOLOv3 - Project Detail</title>
 
   <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
 
@@ -90,12 +90,12 @@
         </div>
           
           <div class="blog-tags inline-tags" id="project-tech-tags">
-              <span class="blog-tag-item">Python</span>
-              <span class="blog-tag-item">YOLOv3</span>
-              <span class="blog-tag-item">OpenCV</span>
+            <span class="blog-tag-item">Python</span>
+            <span class="blog-tag-item">YOLOv3</span>
+            <span class="blog-tag-item">OpenCV</span>
             <span class="blog-tag-item">TensorFlow/PyTorch</span>
-              <span class="blog-tag-item">Deep Learning / Computer Vision</span>
-            </div>
+            <span class="blog-tag-item">Computer Vision</span>
+          </div>
 
           <h1 class="h1 article-title detail-title">Vehicle Counting and Classification at Crossroads Using YOLOv3</h1>
           
@@ -103,66 +103,64 @@
 
         <figure class="detail-banner-box">
           
-          <img src="./assets/images/project 6.png" alt="Event Driven Microservices Architecture" loading="lazy">
+          <img src="./assets/images/project 6.png" alt="Vehicle counting and classification research output" loading="lazy">
         </figure>
 
         <div class="detail-content">
 
-          <p style="text-align: justify;">
-            Executed a final-year academic research project focused on building an automated <strong>Vehicle Counting and Classification system</strong> for crossroads using <strong>Deep Learning</strong>. The system utilized the state-of-the-art <strong>YOLOv3 (You Only Look Once)</strong> model for real-time object detection, combined with custom <strong>Image Cropping techniques</strong> to optimize detection performance in complex intersection scenarios. The project involved rigorous data annotation, training the model on custom datasets, and successfully validating the system's ability to accurately count and classify various vehicle types passing through an intersection.
+          <p>
+            Built a final-year research project for automated <strong>vehicle counting and classification</strong> at
+            crossroads using <strong>YOLOv3</strong> and computer-vision preprocessing techniques.
+          </p>
 
 
 
 
 
-          <h2 class="h3 content-heading">Core Challenges & Goals</h2>
+          <h2 class="h3 content-heading">Recruiter Snapshot</h2>
 
           <ul class="detail-list">
-            <li>
-              <strong>• Problem (Accuracy):</strong>
-                <li>Traditional methods for traffic counting were manual and inaccurate. The problem was to create an automated system that could perform object detection and counting with high precision in dynamic, real-world traffic scenarios.
-            </li>
-            <li>
-              <strong>• Goal (Model Performance):</strong>
-                <li>Train and tune the YOLOv3 model and implement image preprocessing techniques (cropping) to minimize false positives/negatives, aiming for a high detection and classification accuracy metric.
-            </li>
-            <li>
-                <strong>• Goal (Practical Output):</strong>
-                  <li>Successfully generate reliable, time-series data outputs on vehicle counts (e.g., cars, motorcycles) to support traffic flow analysis and urban planning studies.
-              </li>
+            <li><strong>Problem:</strong> replace manual traffic counting with automated detection.</li>
+            <li><strong>Approach:</strong> model training, custom annotation, and region-focused preprocessing.</li>
+            <li><strong>Output:</strong> structured vehicle count data for analysis use cases.</li>
           </ul>
 
           <h2 class="h3 content-heading">Architecture Overview</h2>
-          
 
           <ul class="detail-list">
             <li>
-              <strong>Input Layer:</strong> 
+              <strong>Input layer</strong>
               <ul>
-                Raw video streams or image sequences of a crossroad are ingested.
+                <li>Raw video streams or image sequences from crossroads.</li>
               </ul>
-          <li>
-              <strong>Preprocessing Layer:</strong> 
+            </li>
+            <li>
+              <strong>Preprocessing layer</strong>
               <ul>
-                Image Cropping techniques are applied using OpenCV to focus the detection area and reduce computational overhead for the model.
+                <li>OpenCV cropping to focus detection zones and reduce noise.</li>
               </ul>
-          <li>
-            <strong>Model Core:</strong> 
-            <ul>
-                YOLOv3 (You Only Look Once) framework serves as the core deep learning model for feature extraction and bounding box generation.
-            </ul>
-
+            </li>
             <li>
-                <strong>Tracking/Counting Logic:</strong> 
-                <ul>
-                    Custom Python/OpenCV scripts implement logic to track detected objects across frames and increment the count once a vehicle crosses a defined virtual line.
-                </ul>
-
+              <strong>Model and counting logic</strong>
+              <ul>
+                <li>YOLOv3 for object detection and bounding box prediction.</li>
+                <li>Custom Python tracking logic to count vehicles crossing virtual lines.</li>
+              </ul>
+            </li>
             <li>
-                <strong>Output Layer: </strong> 
-                <ul>
-                    Output data (vehicle counts, classification, and timestamps) is stored in local files (e.g., CSV/JSON) for analysis.
-                </ul>
+              <strong>Output layer</strong>
+              <ul>
+                <li>Structured CSV/JSON output with timestamps and vehicle classes.</li>
+              </ul>
+            </li>
+          </ul>
+
+          <h2 class="h3 content-heading">Key Contributions</h2>
+
+          <ul class="detail-list">
+            <li>Created and curated training data for intersection-specific scenarios.</li>
+            <li>Improved detection reliability through targeted preprocessing.</li>
+            <li>Delivered reproducible traffic-count output for downstream analysis.</li>
           </ul>
 
           

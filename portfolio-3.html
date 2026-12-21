@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HRIS Astra Graphia Information Technology</title>
+  <title>Man Power Planning - Project Detail</title>
 
   <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
 
@@ -90,12 +90,12 @@
         </div>
           
           <div class="blog-tags inline-tags" id="project-tech-tags">
-              <span class="blog-tag-item">.NET 8</span>
-              <span class="blog-tag-item">Monolithic</span>
-              <span class="blog-tag-item">Blazor</span>
+            <span class="blog-tag-item">.NET 8</span>
+            <span class="blog-tag-item">Monolithic</span>
+            <span class="blog-tag-item">Blazor</span>
             <span class="blog-tag-item">Redis</span>
-              <span class="blog-tag-item">Rest API</span>
-            </div>
+            <span class="blog-tag-item">REST API</span>
+          </div>
 
           <h1 class="h1 article-title detail-title">Man Power Planning</h1>
           
@@ -103,75 +103,55 @@
 
         <figure class="detail-banner-box">
           
-          <img src="./assets/images/project 3.png" alt="Event Driven Microservices Architecture" loading="lazy">
+          <img src="./assets/images/project 3.png" alt="Man Power Planning system dashboard" loading="lazy">
         </figure>
 
         <div class="detail-content">
 
-          <p style="text-align: justify;">
-            Executed a critical <strong>full-stack migration of the Man Power Planning system</strong> from <strong>.NET 5 to .NET 8</strong>, ensuring seamless continuity for over <strong>100 users</strong> across various Holding and Subholding companies. The project involved a complete rebuild of the application's legacy flow, creating a new, modern, and <strong>UX-friendly user interface (UI) using Blazor</strong> while simultaneously revamping the backend logic using <strong>.NET 8</strong>. Key responsibilities included guaranteeing smooth backend code compatibility, enhancing overall application performance, and collaborating closely with stakeholders to accommodate specific UI requirements and bug fixes.
+          <p>
+            Led a full-stack modernization of the Man Power Planning platform from <strong>.NET 5 to .NET 8</strong>,
+            preserving operational continuity for <strong>100+ enterprise users</strong> across multiple business units.
+          </p>
 
-
-          <h2 class="h3 content-heading">Core Challenges & Goals</h2>
+          <h2 class="h3 content-heading">Recruiter Snapshot</h2>
 
           <ul class="detail-list">
-            <li>
-              <strong>• Smooth Migration from .NET 5 to .NET 8 without Issues:</strong>
-                <li>The primary goal was to successfully migrate the entire legacy application codebase and infrastructure dependencies from .NET 5 to the enhanced .NET 8 runtime, ensuring zero disruption to business operations.
-            </li>
-            <li>
-              <strong>• Accommodate UI Needs and Bugfix:</strong>
-                <li>Modernize the outdated user experience by implementing a new, UX-friendly UI using Blazor. Simultaneously, ensure all legacy business flows are correctly rebuilt with robust bug fixes.
-            </li>
-            <li>
-              <strong>• Enhance Query Logic Backend:</strong>
-                <li>Optimize critical data retrieval processes by analyzing and refactoring complex query logic within the backend to improve application responsiveness for 100+ users.
-            </li>
+            <li><strong>Goal:</strong> zero-disruption migration to .NET 8.</li>
+            <li><strong>UX:</strong> rebuilt interface with Blazor for better usability.</li>
+            <li><strong>Performance:</strong> optimized data retrieval and cache strategy.</li>
           </ul>
 
           <h2 class="h3 content-heading">Architecture Overview</h2>
-          
 
           <ul class="detail-list">
             <li>
-              <strong>Core Architecture:</strong> 
+              <strong>Core architecture</strong>
               <ul>
-                Monolithic Application built using ASP.NET Core 8. The application combines the Presentation (Blazor), Business Logic, and Data Access layers into a single deployment unit.
+                <li>Monolithic ASP.NET Core 8 application with Blazor UI and shared domain layer.</li>
               </ul>
-          <li>
-              <strong>Presentation Layer:</strong> 
-              <ul>
-                Blazor framework used for developing the new, rich, and UX-friendly front-end interface, communicating with the backend via REST APIs.
-              </ul>
-          <li>
-            <strong>Data Store:</strong> 
-            <ul>
-                SQL Server serves as the relational data store for all Man Power Planning data, including organizational structures and planning metrics.
-
-            </ul>
-
+            </li>
             <li>
-                <strong>Caching:</strong> 
-                <ul>
-                    Redis is integrated as a separate caching layer, primarily used to store frequently accessed data or the results of slow-running queries, reducing the load on the SQL Server.
-                </ul>
+              <strong>Presentation layer</strong>
+              <ul>
+                <li>Blazor pages for workforce planning, approvals, and reporting workflows.</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Data and caching</strong>
+              <ul>
+                <li>SQL Server as primary relational store for planning records.</li>
+                <li>Redis caching for frequently accessed or expensive read operations.</li>
+              </ul>
+            </li>
           </ul>
 
 
-          <h2 class="h3 content-heading">Critical Performance Tuning</h2>
+          <h2 class="h3 content-heading">Key Contributions</h2>
 
           <ul class="detail-list">
-            <li>
-              <strong>• Code Refactoring:</strong>
-                <li>Reduce redundant queries in the backend code by refactoring data access patterns and implementing efficient query structures in .NET 8.
-            </li>
-            <li>
-              <strong>• SQL Optimization:</strong>
-                <li>Inspect performance using SQL Server Query Plans and add necessary indexes to enhance the performance of complex data retrieval and reporting queries.
-            <li>
-              <strong>• Caching Implementation:</strong>
-                <li>Utilize Redis for caching data resulting from queries that are rarely updated or perform slowly, improving latency for repeated data requests from the Blazor UI.
-            </li>
+            <li>Refactored legacy backend flows and removed redundant query patterns.</li>
+            <li>Used SQL query-plan analysis to apply targeted indexing improvements.</li>
+            <li>Delivered a faster and more stable user experience after migration.</li>
           </ul>
 
           

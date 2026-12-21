@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Escrow Payment System</title>
+  <title>Escrow Payment System - Project Detail</title>
 
   <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
 
@@ -90,12 +90,12 @@
         </div>
           
           <div class="blog-tags inline-tags" id="project-tech-tags">
-              <span class="blog-tag-item">Java Springboot</span>
-              <span class="blog-tag-item">Microservices</span>
-              <span class="blog-tag-item">MongoDB</span>
+            <span class="blog-tag-item">Java Spring Boot</span>
+            <span class="blog-tag-item">Microservices</span>
+            <span class="blog-tag-item">MongoDB</span>
             <span class="blog-tag-item">Kafka</span>
-              <span class="blog-tag-item">Rest API</span>
-            </div>
+            <span class="blog-tag-item">REST API</span>
+          </div>
 
           <h1 class="h1 article-title detail-title">Escrow Payment System</h1>
           
@@ -103,63 +103,58 @@
 
         <figure class="detail-banner-box">
           
-          <img src="./assets/images/project 4.png" alt="Event Driven Microservices Architecture" loading="lazy">
+          <img src="./assets/images/project 4.png" alt="Escrow payment platform architecture" loading="lazy">
         </figure>
 
         <div class="detail-content">
 
-          <p style="text-align: justify;">
-            Designed and developed the backend services for Paykita, a high-availability mobile and web-based escrow payment system engineered to ensure secure and trustworthy transactions between customers and businesses. Focus was placed on building robust internal monitoring and reconciliation reports, alongside a detailed transaction history engine (utilizing MongoDB). A critical contribution involved engineering seamless and highly secure integration services with various Indonesian banks and 3rd party Payment Gateways, utilizing a Java Springboot Microservices architecture underpinned by Kafka for resilient, event-driven communication.
+          <p>
+            Built backend services for a high-availability escrow payment platform that supports secure digital
+            transactions between customers and merchants on web and mobile channels.
+          </p>
 
 
 
-          <h2 class="h3 content-heading">Core Challenges & Goals</h2>
+          <h2 class="h3 content-heading">Recruiter Snapshot</h2>
 
           <ul class="detail-list">
-            <li>
-              <strong>• Data Visibility:</strong>
-                <li>Provide APIs for near real-time data display using Kafka
-            </li>
-            <li>
-              <strong>• Security & Availability:</strong>
-                <li>Ensure Payment Gateway integration with banks runs securely and is highly available.
-            </li>
-            <li>
-              <strong>• Scalability & Integrity:</strong>
-                <li>Maintain service integrity across distributed transaction flows.
+            <li><strong>Domain:</strong> fintech escrow transactions and reconciliation.</li>
+            <li><strong>Priority:</strong> secure bank/payment-gateway integration.</li>
+            <li><strong>Focus:</strong> event reliability, visibility, and transaction integrity.</li>
           </ul>
 
           <h2 class="h3 content-heading">Architecture Overview</h2>
-          
 
           <ul class="detail-list">
             <li>
-              <strong>Core Architecture:</strong> 
+              <strong>Core architecture</strong>
               <ul>
-                Event-Driven Microservices utilizing Java Springboot. The system is composed of small, decoupled services communicating asynchronously.
+                <li>Event-driven microservices with Java Spring Boot.</li>
+                <li>Decoupled services communicating asynchronously through Kafka.</li>
               </ul>
-          <li>
-              <strong>Ingestion & Messaging:</strong> 
+            </li>
+            <li>
+              <strong>Messaging and processing</strong>
               <ul>
-                Kafka acts as the high-throughput message broker, handling all transactional events for secure, asynchronous communication between services.
+                <li>Kafka as central event backbone for transactional flows.</li>
+                <li>Durable event processing for reconciliation and monitoring.</li>
               </ul>
-          <li>
-            <strong>Command/Data Store:</strong> 
-            <ul>
-                MongoDB is utilized as the primary transactional data store, offering high flexibility and horizontal scalability for handling high-volume payment transactions.
-            </ul>
-
+            </li>
             <li>
-                <strong>API Communication:</strong> 
-                <ul>
-                    REST APIs are used for synchronous external communication (mobile/web requests) and for secure interaction with 3rd party bank integration services.
-                </ul>
+              <strong>Data and APIs</strong>
+              <ul>
+                <li>MongoDB for transaction histories and operational records.</li>
+                <li>REST APIs for app traffic and secure third-party integrations.</li>
+              </ul>
+            </li>
+          </ul>
 
-            <li>
-                <strong>Query/Reporting:</strong> 
-                <ul>
-                    Dedicated Microservices and MongoDB collections are used to generate and serve internal monitoring and reporting data, optimized for fast retrieval.
-                </ul>
+          <h2 class="h3 content-heading">Key Contributions</h2>
+
+          <ul class="detail-list">
+            <li>Implemented secure banking and payment gateway service integrations.</li>
+            <li>Built monitoring and reconciliation services to improve operational trust.</li>
+            <li>Enabled near real-time transaction visibility for internal users.</li>
           </ul>
 
           
